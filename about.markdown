@@ -4,15 +4,11 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+## Acerca de PunoTránsito
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+**PunoTránsito** es un proyecto académico desarrollado en el curso de **Mantenimiento de Sistemas de Información** utilizando **Jekyll**, **Git**, **GitHub**, **GitHub Pages**, **Visual Studio Code** / **Cursor** y **GitKraken**.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+### Objetivos
+* Publicar un sitio estático multi-archivo en **GitHub Pages**.
+* Aplicar flujos de trabajo con ramas (`main`, `develop`, `feature/...`) y **Pull Requests**.
+* Registrar aportes reales del equipo para el análisis de gestión del proyecto.

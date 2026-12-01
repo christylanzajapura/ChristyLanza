@@ -19,33 +19,21 @@
 # in the templates via {{ site.myvariable }}.
 
 title: PunoTránsito
-description: Sistema de información y monitoreo de tránsito en Puno
+email: lanzachristy@gmail.com
+description: >-
+  Sistema de información, rutas y monitoreo de tránsito en la ciudad de Puno.
 baseurl: "/ChristyLanza"
 url: "https://christylanzajapura.github.io"
-twitter_username: jekyllrb
-github_username:  jekyll
+github_username: christylanzajapura
 
-# Build settings
+# Navegación superior en el tema minima
+header_pages:
+  - index.markdown
+  - aplicacion.html
+  - rutas.markdown
+  - about.markdown
+
 theme: minima
+
 plugins:
   - jekyll-feed
-
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
