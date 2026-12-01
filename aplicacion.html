@@ -4,8 +4,21 @@ title: Aplicación PunoTránsito
 permalink: /aplicacion/
 ---
 
+<nav class="breadcrumbs-puno" aria-label="Migas de pan">
+  <a href="{{ '/' | relative_url }}">Inicio</a>
+  <span>/</span>
+  <span>Aplicación PunoTránsito</span>
+</nav>
+
 <div class="panel-visor">
-  <p><strong>Visor interactivo de PunoTránsito:</strong></p>
+  <div class="barra-botones-extra" style="margin-top: 0; margin-bottom: 1rem;">
+    <a class="btn-dorado" href="https://sites.google.com/view/puno-transito/full-page-embed" target="_blank" rel="noopener noreferrer">
+      ↗ Abrir en pestaña nueva
+    </a>
+    <a class="btn-turquesa" href="{{ '/rutas/' | relative_url }}">🗺️ Ver Rutas</a>
+    <a class="btn-morado" href="{{ '/' | relative_url }}">← Volver al Inicio</a>
+  </div>
+
   <div class="contenedor-app">
     <iframe
       src="https://sites.google.com/view/puno-transito/full-page-embed"
@@ -14,9 +27,4 @@ permalink: /aplicacion/
       title="Aplicación PunoTránsito">
     </iframe>
   </div>
-  <p style="margin-top: 0.75rem;">
-    <a class="btn-puno-primario" href="https://sites.google.com/view/puno-transito/full-page-embed" target="_blank" rel="noopener noreferrer">
-      Abrir en ventana completa
-    </a>
-  </p>
 </div>

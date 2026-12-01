@@ -1,0 +1,37 @@
+<footer class="footer-puno">
+  <div class="footer-grid">
+    <div>
+      <h3>PunoTránsito</h3>
+      <p>Plataforma informativa y de monitoreo de movilidad y rutas en Puno, Perú.</p>
+      <p><strong>Atención:</strong> Lun – Vie, 08:00 – 18:00 (hora Perú -05:00)</p>
+      <p><strong>Correo:</strong> <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+
+    <div>
+      <h3>Navegación y Redes</h3>
+      <ul>
+        <li><a href="{{ '/' | relative_url }}">Inicio</a></li>
+        <li><a href="{{ '/aplicacion/' | relative_url }}">Aplicación PunoTránsito</a></li>
+        <li><a href="{{ '/rutas/' | relative_url }}">Rutas</a></li>
+        <li><a href="{{ '/acerca/' | relative_url }}">Acerca de</a></li>
+        <li><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="https://sites.google.com/view/puno-transito/full-page-embed" target="_blank" rel="noopener noreferrer">Google Sites ↗</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Aspectos Legales (Perú)</h3>
+      <ul>
+        <li><a href="{{ '/legales/#privacidad' | relative_url }}">Aviso de Privacidad y Cookies</a></li>
+        <li><a href="{{ '/legales/#terminos' | relative_url }}">Términos y Condiciones</a></li>
+        <li><a href="{{ '/legales/#reclamaciones' | relative_url }}" class="link-reclamaciones">📘 Libro de Reclamaciones</a></li>
+      </ul>
+      <p class="nota-ssl">🔒 Conexión protegida con HTTPS (SSL) y optimizada para móviles.</p>
+    </div>
+  </div>
+
+  <div class="footer-base">
+    <span>© {{ 'now' | date: "%Y" }} PunoTránsito • Proyecto académico</span>
+    <span>Hecho con Jekyll y GitHub Pages</span>
+  </div>
+</footer>
