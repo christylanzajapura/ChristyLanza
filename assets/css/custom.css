@@ -43,3 +43,14 @@
   margin-top: 0.75rem;
   font-size: 0.95rem;
 }
+
+#operaciones-git {
+  margin-top: 1.5rem;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+#operaciones-git ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
