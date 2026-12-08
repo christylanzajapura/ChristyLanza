@@ -23,12 +23,12 @@ title: Inicio
 </section>
 
 <form class="buscador-puno" onsubmit="event.preventDefault(); filtrarSeccionesPuno();">
-  <input id="input-busqueda-puno" type="search" placeholder="Buscar en la página (ej. rutas, aplicación, horarios, FAQ, reclamos)..." aria-label="Buscar en la página">
+  <input id="input-busqueda-puno" type="search" placeholder="Buscar en la página (ej. rutas, aplicación, horarios, FAQ, reclamos, git)..." aria-label="Buscar en la página">
   <button type="submit" class="btn-turquesa">Buscar</button>
   <button type="button" class="btn-dorado" onclick="limpiarBusquedaPuno()">Limpiar</button>
 </form>
 
-<section data-buscar="aplicacion visor mapa rutas equipo informacion">
+<section data-buscar="aplicacion visor mapa rutas equipo informacion git">
   <h2>Accesos rápidos y módulos</h2>
   <div class="grid-modulos">
     <article class="tarjeta-modulo azul">
@@ -60,6 +60,14 @@ title: Inicio
       <p>Consulta privacidad, términos y el Libro de Reclamaciones virtual.</p>
       <div class="barra-botones-extra">
         <a class="btn-morado" href="{{ '/legales/' | relative_url }}">Ver legales</a>
+      </div>
+    </article>
+
+    <article class="tarjeta-modulo turquesa">
+      <h3>Control de Versiones Git</h3>
+      <p>Commits, push, pull requests, ramas y workflows activos en <strong>PunoTránsito</strong>.</p>
+      <div class="barra-botones-extra">
+        <a class="btn-turquesa" href="#operaciones-git">Ver operaciones →</a>
       </div>
     </article>
   </div>
@@ -164,6 +172,17 @@ title: Inicio
       <a class="btn-turquesa" href="https://www.openstreetmap.org/?mlat=-15.8402&amp;mlon=-70.0219#map=14/-15.8402/-70.0219" target="_blank" rel="noopener noreferrer">Ver mapa ampliado ↗</a>
     </div>
   </div>
+</section>
+
+<section id="operaciones-git" class="tarjeta-modulo turquesa" data-buscar="commits push pull request workflows ramas git">
+  <h2>Operaciones de Mantenimiento y Control de Versiones</h2>
+  <ul>
+    <li><strong>Commits:</strong> Registros puntuales con <code>git commit -m "..."</code> para cada cambio validado.</li>
+    <li><strong>Push:</strong> Envío de ramas locales al remoto (<code>git push origin develop</code> y <code>git push origin main</code>).</li>
+    <li><strong>Pull Requests (PR):</strong> Revisión de cambios y fusión controlada de <code>feature/*</code> → <code>develop</code> → <code>main</code>.</li>
+    <li><strong>Workflows (CI/CD):</strong> Compilación y despliegue automático mediante <code>pages-build-deployment</code> en GitHub Actions.</li>
+    <li><strong>CRUD de archivos:</strong> Agregaciones (<code>git add</code>), modificaciones (<code>git diff</code>) y eliminaciones (<code>git rm</code> / <code>git branch -d</code>).</li>
+  </ul>
 </section>
 
 <a class="btn-flotante-contacto" href="#contacto-rapido">💬 Contacto</a>

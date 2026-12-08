@@ -28,9 +28,17 @@ function enviarFormularioCortoPuno() {
   }
 }
 
+const registroOperacionesGit = {
+  proyecto: "PunoTránsito",
+  operaciones: ["commit", "push", "pull_request", "workflow", "add", "update", "delete"],
+  ramas: ["main", "develop", "feature/*"],
+  despliegue: "GitHub Actions + GitHub Pages"
+};
+
 document.addEventListener("DOMContentLoaded", () => {
   const input = document.getElementById("input-busqueda-puno");
   if (input) {
     input.addEventListener("input", filtrarSeccionesPuno);
   }
+  console.info("Operaciones de mantenimiento registradas:", registroOperacionesGit);
 });
